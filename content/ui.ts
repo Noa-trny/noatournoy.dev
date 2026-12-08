@@ -34,8 +34,8 @@ export const ui = {
   // chaine ecrite a la main y serait perdue au prochain passage du generateur.
 
   dispo: {
-    fr: "Disponible, alternance dès octobre 2026",
-    en: "Open to work, apprenticeship from October 2026",
+    fr: "En alternance chez ADEO",
+    en: "Apprentice at ADEO",
   } satisfies L<string>,
   voirProjets: { fr: "Voir les projets", en: "View projects" } satisfies L<string>,
   meContacter: { fr: "Me contacter", en: "Get in touch" } satisfies L<string>,
